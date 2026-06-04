@@ -1,0 +1,52 @@
+/* ════════════════════════════════════════
+   CSS CUSTOM PROPERTIES — Theme Tokens
+   Imported by index.css
+════════════════════════════════════════ */
+:root {
+  /* ── Light Theme ── */
+  --bg-main:     #f8fafc;
+  --bg-side:     #f1f5f9;
+  --text-main:   #0f172a;
+  --text-dim:    #64748b;
+  --border:      #e2e8f0;
+  --accent:      #2563eb;
+  --accent-h:    #1d4ed8;
+  --bubble-user: #2563eb;
+  --bubble-ai:   #e8edf5;
+  --input-bg:    #ffffff;
+  --scrollbar:   #cbd5e1;
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.06);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.12);
+
+  /* ── Sidebar Dimensions ── */
+  --sidebar-w:          256px;
+  --sidebar-w-collapsed: 64px;
+  --sidebar-dur:        0.28s;
+  --sidebar-ease:       cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Radii ── */
+  --r-sm:  6px;
+  --r-md:  10px;
+  --r-lg:  14px;
+  --r-xl:  18px;
+  --r-2xl: 24px;
+}
+
+.dark {
+  /* ── Dark Theme ── */
+  --bg-main:     #0f172a;
+  --bg-side:     #08101e;
+  --text-main:   #f1f5f9;
+  --text-dim:    #64748b;
+  --border:      #1e293b;
+  --accent:      #3b82f6;
+  --accent-h:    #2563eb;
+  --bubble-user: #3b82f6;
+  --bubble-ai:   #1e293b;
+  --input-bg:    #172032;
+  --scrollbar:   #334155;
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.35);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.45);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.55);
+}
